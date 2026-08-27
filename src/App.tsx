@@ -14,7 +14,7 @@ export default function App() {
     date: new Date().toISOString().split('T')[0],
     
     // Issuer Data (New)
-    issuerName: 'SABER VIRTUAL (Acompañamiento Margarita Hurtado)',
+    issuerName: 'SABER VIRTUAL (Acompañamiento Centro de formación ORARIEL)',
     issuerNit: '900277502-1',
     issuerAddress: 'Sede Administrativa: Cra. 38 N° 2- 69',
     issuerCity: 'Barrio 14 de Julio, Cali - Colombia',
@@ -343,10 +343,10 @@ export default function App() {
 
                     <footer>
                         <p>
-                            SABER VIRTUAL en acompañamiento con MARGARITA HURTADO | NIT: 900277502-1 | CAMARA DE COMERCIO N° 034546-2<br />
-                            DANE N° 376109011002 | RECONOCIMIENTO OFICIAL 2420 DE DICIEMBRE 10 DEL 2.002 | RESOLUCIÓN 0839 ENERO 8 DEL 2.010<br />
+                            SABER VIRTUAL en convenio con el Centro de formación ORARIEL| NIT: 900277502-1 |RECONOCIMIENTO OFICIAL 2420 DE DICIEMBRE 10 DEL 2.002 
+                            | RESOLUCIÓN 0839 ENERO 8 DEL 2.010<br />
                             REGULADO BAJO EL DECRETO 299 DEL 2009 DEL MINISTERIO DE EDUCACIÓN NACIONAL.<br />
-                            Cali, Valle del Cauca, Colombia.
+                            Buenaventura, Valle del Cauca, Colombia.
                         </p>
                     </footer>
                 </div>

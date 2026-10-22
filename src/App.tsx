@@ -14,7 +14,7 @@ export default function App() {
     date: new Date().toISOString().split('T')[0],
     
     // Issuer Data (New)
-    issuerName: 'SABER VIRTUAL (Acompañamiento Centro de formación ORARIEL)',
+    issuerName: 'SABER VIRTUAL (Acompañamiento Centro de formación CENTRO DE FORMACIÓN INTEGRAL MARGARITA HURTADO)',
     issuerNit: '900277502-1',
     issuerAddress: 'Sede Administrativa: Cra. 38 N° 2- 69',
     issuerCity: 'Barrio 14 de Julio, Cali - Colombia',
@@ -343,7 +343,7 @@ export default function App() {
 
                     <footer>
                         <p>
-                            SABER VIRTUAL en convenio con el Centro de formación ORARIEL| NIT: 900277502-1 |RECONOCIMIENTO OFICIAL 2420 DE DICIEMBRE 10 DEL 2.002 
+                            SABER VIRTUAL en convenio con el Centro de formación CENTRO DE FORMACIÓN INTEGRAL MARGARITA HURTADO| NIT: 900277502-1 |RECONOCIMIENTO OFICIAL 2420 DE DICIEMBRE 10 DEL 2.002 
                             | RESOLUCIÓN 0839 ENERO 8 DEL 2.010<br />
                             REGULADO BAJO EL DECRETO 299 DEL 2009 DEL MINISTERIO DE EDUCACIÓN NACIONAL.<br />
                             Buenaventura, Valle del Cauca, Colombia.
